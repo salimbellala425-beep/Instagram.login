@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <!-- Instagram Logo -->
+            <div class="instagram-logo">
+                <h1>Instagram</h1>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="login-form">
+                <input type="text" id="username" placeholder="Phone number, username or email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit" class="login-btn">Log in</button>
+            </form>
+
+            <!-- Divider -->
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <!-- Facebook Login -->
+            <a href="#" class="facebook-login">
+                <i class="fab fa-facebook"></i> Log in with Facebook
+            </a>
+
+            <!-- Forgot Password -->
+            <a href="#" class="forgot-password">Forgot password?</a>
+
+            <!-- Sign Up Link -->
+            <div class="signup-box">
+                <p>Don't have an account? <a href="#" class="signup-link">Sign up</a></p>
+            </div>
+        </div>
+
+        <!-- Get App Section -->
+        <div class="app-section">
+            <p>Get the app.</p>
+            <div class="app-links">
+                <a href="#"><img src="https://www.instagram.com/static_assets/images/homepage/phones/home-phones.png" alt="Download on App Store"></a>
+                <a href="#"><img src="https://www.instagram.com/static_assets/images/homepage/phones/home-phones.png" alt="Get it on Google Play"></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message" style="display:none;">
+        Login Successful! ✓
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
